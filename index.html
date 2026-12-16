@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليل Zeus للتثبيت الجانبي | Zeus Sideloading Guide — إعداد المبرمج مرتضى</title>
+<meta name="description" content="صفحة تعريف أصلية بأداة Zeus لتوقيع وتثبيت ملفات IPA على iPhone وiPad بدون جلبريك، مع روابط التنزيل الرسمية وخطوات الاستخدام. Zeus من تطوير فريقها — getzeus.app. إعداد الصفحة: المبرمج مرتضى / Programmer Mortada.">
+<style>
+:root{--bg:#070b1d;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.14);--txt:#eef2ff;--mut:#a5b4fc;--acc:#facc15;--acc2:#818cf8;--red:#e11d2e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:radial-gradient(1000px 600px at 85% -10%,#2b2a7a,transparent),radial-gradient(800px 500px at 0 110%,#4c1d95,transparent),var(--bg);color:var(--txt);line-height:1.75}
+.wrap{max-width:1080px;margin:auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0}
+.logo{font-weight:800;font-size:22px}.logo span{color:var(--acc)}
+button{font:inherit;cursor:pointer}
+.lang{background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:999px;padding:8px 18px;transition:.25s}
+.lang:hover{transform:translateY(-2px);border-color:var(--acc)}
+.hero{text-align:center;padding:44px 16px 30px;animation:rise .8s ease both}
+.bolt{font-size:72px;display:inline-block;animation:float 3s ease-in-out infinite;filter:drop-shadow(0 10px 24px rgba(250,204,21,.45))}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-14px) rotate(3deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(30px,6vw,52px);margin:10px 0;line-height:1.3}
+.sub{color:var(--mut);font-size:clamp(16px,3vw,20px);max-width:760px;margin:auto}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:14px 28px;border-radius:16px;font-weight:800;text-decoration:none;transition:.25s}
+.btn.main{background:linear-gradient(135deg,#facc15,#f59e0b);color:#1c1203;box-shadow:0 12px 30px rgba(245,158,11,.35)}
+.btn.ghost{background:var(--card);color:var(--txt);border:1px solid var(--line)}
+.btn:hover{transform:translateY(-3px) scale(1.02)}
+.credit{margin:26px auto;max-width:820px;background:rgba(250,204,21,.08);border:1px solid rgba(250,204,21,.4);border-radius:18px;padding:16px 20px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:22px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;backdrop-filter:blur(8px);transition:.3s;animation:rise .7s ease both}
+.card:hover{transform:translateY(-6px);border-color:var(--acc2);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.card .ic{font-size:38px;display:inline-block;transition:.3s}
+.card:hover .ic{transform:scale(1.2) rotate(-6deg)}
+h2{font-size:clamp(24px,4vw,34px);margin:38px 0 8px}
+h2 .bar{display:block;width:72px;height:5px;border-radius:99px;background:linear-gradient(90deg,var(--acc),var(--acc2));margin-top:8px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:18px;overflow:hidden}
+th,td{padding:13px 15px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+th{background:rgba(129,140,248,.16)}
+.steps{counter-reset:s;display:grid;gap:14px;margin:18px 0}
+.step{display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;align-items:flex-start}
+.step::before{counter-increment:s;content:counter(s);flex:0 0 42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--acc),#f59e0b);color:#1c1203;font-weight:900;display:grid;place-items:center;font-size:19px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:800}
+.warn{background:rgba(225,29,46,.1);border:1px solid rgba(225,29,46,.5);border-radius:18px;padding:18px 20px;margin:22px 0}
+a{color:#93c5fd}
+footer{text-align:center;color:var(--mut);padding:34px 10px 90px}
+footer b{color:var(--txt)}
+/* Sabouna */
+#sab{position:fixed;bottom:20px;inset-inline-end:20px;width:68px;height:68px;border-radius:50%;border:none;background:radial-gradient(circle at 35% 30%,#ff8a8a,#e11d2e 55%,#8f0f1d);box-shadow:0 14px 34px rgba(225,29,46,.5);z-index:50;animation:float 3.4s ease-in-out infinite}
+.eye{position:absolute;top:22px;width:15px;height:20px;background:#fff;border-radius:50%}
+.eye.l{left:15px}.eye.r{right:15px}
+.pupil{position:absolute;left:4px;top:7px;width:7px;height:7px;background:#111;border-radius:50%;transition:transform .08s}
+#panel{position:fixed;bottom:100px;inset-inline-end:20px;width:min(360px,calc(100vw - 40px));max-height:70vh;display:none;flex-direction:column;background:#101736;border:1px solid var(--line);border-radius:22px;z-index:51;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+#panel.open{display:flex;animation:rise .35s ease both}
+#panel .hd{padding:14px 18px;font-weight:900;background:rgba(225,29,46,.18)}
+#msgs{padding:14px;overflow:auto;display:grid;gap:10px}
+.msg{padding:10px 14px;border-radius:16px;background:var(--card);white-space:pre-wrap}
+.msg.me{background:rgba(129,140,248,.25);justify-self:end}
+.chips{display:flex;gap:8px;flex-wrap:wrap;padding:0 14px 10px}
+.chip{background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px}
+#form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+#inp{flex:1;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:12px;color:var(--txt);padding:10px}
+#send{background:var(--red);color:#fff;border:none;border-radius:12px;padding:10px 18px;font-weight:800}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="logo">⚡ Zeus <span data-ar="دليل التثبيت الجانبي" data-en="Sideloading Guide">دليل التثبيت الجانبي</span></div>
+<button class="lang" id="langBtn" aria-label="Language">English</button>
+</header>
+
+<section class="hero">
+<div class="bolt">⚡</div>
+<h1 data-ar="ثبّت التطبيقات على iPhone وiPad بدون جلبريك" data-en="Install apps on iPhone &amp; iPad without a jailbreak">ثبّت التطبيقات على iPhone وiPad بدون جلبريك</h1>
+<p class="sub" data-ar="Zeus يوقّع ملفات IPA ويثبّتها على جهازك بحساب Apple الخاص بك، مجاناً وبدون جلبريك، ويتطلب iOS 17 أو أحدث. هذه الصفحة شرح عربي/إنجليزي من إعدادي لطريقة الحصول على الأداة واستخدامها بأمان، وكل روابط التنزيل رسمية." data-en="Zeus signs IPA files and installs them on your device with your own Apple account, free and without a jailbreak, requiring iOS 17 or later. This page is my Arabic/English guide to getting and safely using the tool, with official download links only.">Zeus يوقّع ملفات IPA ويثبّتها على جهازك بحساب Apple الخاص بك، مجاناً وبدون جلبريك، ويتطلب iOS 17 أو أحدث. هذه الصفحة شرح عربي/إنجليزي من إعدادي لطريقة الحصول على الأداة واستخدامها بأمان، وكل روابط التنزيل رسمية.</p>
+<div class="cta">
+<a class="btn main" href="https://getzeus.app/ar/" target="_blank" rel="noopener" data-ar="⬇️ احصل على Zeus من الموقع الرسمي" data-en="⬇️ Get Zeus from the official site">⬇️ احصل على Zeus من الموقع الرسمي</a>
+<a class="btn ghost" href="https://getzeus.app/ar/news/welcome-to-zeus/" target="_blank" rel="noopener" data-ar="📖 دليل البدء الرسمي" data-en="📖 Official getting-started guide">📖 دليل البدء الرسمي</a>
+</div>
+<div class="credit" data-ar="⚠️ نسبة الفضل: أداة Zeus من تطوير فريق Zeus وموقعها الرسمي getzeus.app، وليست من تطويري. أنا المبرمج مرتضى / Programmer Mortada معدّ وناشر هذه الصفحة التعريفية فقط." data-en="⚠️ Credit: Zeus is developed by the Zeus team and its official site is getzeus.app — it is not my tool. I, المبرمج مرتضى / Programmer Mortada, only prepared and published this guide page.">⚠️ نسبة الفضل: أداة Zeus من تطوير فريق Zeus وموقعها الرسمي getzeus.app، وليست من تطويري. أنا المبرمج مرتضى / Programmer Mortada معدّ وناشر هذه الصفحة التعريفية فقط.</div>
+</section>
+
+<h2><span data-ar="شنو يقدّم Zeus؟" data-en="What does Zeus offer?">شنو يقدّم Zeus؟</span><span class="bar"></span></h2>
+<div class="grid">
+<div class="card"><span class="ic">✍️</span><h3 data-ar="توقيع وتثبيت IPA" data-en="Sign &amp; install IPAs">توقيع وتثبيت IPA</h3><p data-ar="يوقّع ملفات IPA بحساب Apple الخاص بك ويثبّتها مباشرة على iPhone أو iPad، بدون جلبريك وبدون متجر وسيط." data-en="Signs IPA files with your own Apple account and installs them directly on iPhone or iPad — no jailbreak, no middleman store.">يوقّع ملفات IPA بحساب Apple الخاص بك ويثبّتها مباشرة على iPhone أو iPad، بدون جلبريك وبدون متجر وسيط.</p></div>
+<div class="card"><span class="ic">📚</span><h3 data-ar="مكتبة ومصادر" data-en="Library &amp; sources">مكتبة ومصادر</h3><p data-ar="مكتبة تطبيقات جاهزة للتثبيت، ودعم لمصادر AltStore حتى تضيف مصادرك الموثوقة بنفسك." data-en="A ready-to-install app library, plus AltStore source support so you can add your own trusted sources.">مكتبة تطبيقات جاهزة للتثبيت، ودعم لمصادر AltStore حتى تضيف مصادرك الموثوقة بنفسك.</p></div>
+<div class="card"><span class="ic">💿</span><h3 data-ar="ملفات IPSW رسمية" data-en="Official IPSW files">ملفات IPSW رسمية</h3><p data-ar="برامج ثابتة رسمية لأجهزة Apple من خوادم Apple مباشرة، مع حالة توقيع كل إصدار قبل التنزيل." data-en="Official Apple firmware straight from Apple's servers, with signing status for every version before you download.">برامج ثابتة رسمية لأجهزة Apple من خوادم Apple مباشرة، مع حالة توقيع كل إصدار قبل التنزيل.</p></div>
+<div class="card"><span class="ic">🆓</span><h3 data-ar="مجاني" data-en="Free">مجاني</h3><p data-ar="الأداة مجانية، وحساب Apple المجاني يكفي للبدء: توقيع يدوم 7 أيام وبحد أقصى 3 تطبيقات مثبّتة بهذه الطريقة." data-en="The tool is free, and a free Apple account is enough to start: signing lasts 7 days with up to 3 apps installed this way.">الأداة مجانية، وحساب Apple المجاني يكفي للبدء: توقيع يدوم 7 أيام وبحد أقصى 3 تطبيقات مثبّتة بهذه الطريقة.</p></div>
+</div>
+
+<h2><span data-ar="طرق الحصول على Zeus — مقارنة" data-en="Ways to get Zeus — compared">طرق الحصول على Zeus — مقارنة</span><span class="bar"></span></h2>
+<table>
+<tr><th data-ar="الطريقة" data-en="Method">الطريقة</th><th data-ar="تحتاج كمبيوتر؟" data-en="Computer needed?">تحتاج كمبيوتر؟</th><th data-ar="مناسبة لـ" data-en="Best for">مناسبة لـ</th><th data-ar="الرابط الرسمي" data-en="Official link">الرابط الرسمي</th></tr>
+<tr><td><b>a-Shell mini</b></td><td data-ar="لا — الأسهل" data-en="No — the easiest">لا — الأسهل</td><td data-ar="بدون كمبيوتر، من iOS 27" data-en="No computer, from iOS 27">بدون كمبيوتر، من iOS 27</td><td><a href="https://getzeus.app/ar/news/install-with-a-shell-mini/" target="_blank" rel="noopener">getzeus.app</a></td></tr>
+<tr><td><b>iSH</b></td><td data-ar="لا" data-en="No">لا</td><td data-ar="التثبيت من داخل الجهاز عبر iSH" data-en="On-device install via iSH">التثبيت من داخل الجهاز عبر iSH</td><td><a href="https://getzeus.app/ar/news/install-with-ish/" target="_blank" rel="noopener">getzeus.app</a></td></tr>
+<tr><td><b>Zeus Desktop</b></td><td data-ar="نعم، مرة واحدة للإقران" data-en="Yes, once for pairing">نعم، مرة واحدة للإقران</td><td data-ar="Windows / Mac / Linux، وiOS 26 أو أقدم" data-en="Windows / Mac / Linux, iOS 26 or older">Windows / Mac / Linux، وiOS 26 أو أقدم</td><td><a href="https://getzeus.app/ar/" target="_blank" rel="noopener">getzeus.app</a></td></tr>
+<tr><td><b>Zeus Installer</b></td><td data-ar="لا — من Safari" data-en="No — from Safari">لا — من Safari</td><td data-ar="متى كان المثبّت موقّعاً ومتاحاً" data-en="Whenever the installer is signed and available">متى كان المثبّت موقّعاً ومتاحاً</td><td><a href="https://getzeus.app/ar/" target="_blank" rel="noopener">getzeus.app</a></td></tr>
+</table>
+
+<h2><span data-ar="قبل ما تبدي — تحتاج" data-en="Before you start — you need">قبل ما تبدي — تحتاج</span><span class="bar"></span></h2>
+<div class="grid">
+<div class="card"><span class="ic">🍎</span><h3 data-ar="حساب Apple" data-en="An Apple account">حساب Apple</h3><p data-ar="المجاني يكفي. حدوده: توقيع 7 أيام و3 تطبيقات كحد أقصى، وبعدها تجدّد التوقيع." data-en="A free one is enough. Its limits: 7-day signing and up to 3 apps, then you refresh the signature.">المجاني يكفي. حدوده: توقيع 7 أيام و3 تطبيقات كحد أقصى، وبعدها تجدّد التوقيع.</p></div>
+<div class="card"><span class="ic">🛡️</span><h3 data-ar="WireGuard" data-en="WireGuard">WireGuard</h3><p data-ar="تطبيق WireGuard المجاني لتشغيل نفق Zeus أثناء التثبيت والتجديد." data-en="The free WireGuard app to run the Zeus tunnel while installing and refreshing.">تطبيق WireGuard المجاني لتشغيل نفق Zeus أثناء التثبيت والتجديد.</p></div>
+<div class="card"><span class="ic">👨‍💻</span><h3 data-ar="نمط المطوّر" data-en="Developer Mode">نمط المطوّر</h3><p data-ar="فعّل نمط المطوّر من إعدادات الجهاز، وجهازك على iOS 17 أو أحدث." data-en="Enable Developer Mode in your device settings, on iOS 17 or later.">فعّل نمط المطوّر من إعدادات الجهاز، وجهازك على iOS 17 أو أحدث.</p></div>
+</div>
+
+<h2><span data-ar="خطوات الاستخدام" data-en="How to use it">خطوات الاستخدام</span><span class="bar"></span></h2>
+<div class="steps">
+<div class="step"><div><b data-ar="نزّل Zeus من الموقع الرسمي" data-en="Download Zeus from the official site">نزّل Zeus من الموقع الرسمي</b><br><span data-ar="اختر طريقتك من جدول المقارنة أعلاه واتبع دليلها الرسمي خطوة بخطوة." data-en="Pick your method from the comparison table above and follow its official guide step by step.">اختر طريقتك من جدول المقارنة أعلاه واتبع دليلها الرسمي خطوة بخطوة.</span></div></div>
+<div class="step"><div><b data-ar="سجّل دخولك وأقرن الجهاز" data-en="Sign in and pair your device">سجّل دخولك وأقرن الجهاز</b><br><span data-ar="داخل الأداة الرسمية فقط، بحساب Apple الخاص بك." data-en="Inside the official tool only, with your own Apple account.">داخل الأداة الرسمية فقط، بحساب Apple الخاص بك.</span></div></div>
+<div class="step"><div><b data-ar="شغّل نفق WireGuard" data-en="Turn on the WireGuard tunnel">شغّل نفق WireGuard</b><br><span data-ar="فعّل نفق Zeus قبل التثبيت حتى يكتمل التوقيع على جهازك." data-en="Enable the Zeus tunnel before installing so signing completes on your device.">فعّل نفق Zeus قبل التثبيت حتى يكتمل التوقيع على جهازك.</span></div></div>
+<div class="step"><div><b data-ar="اضغط «احصل» بجانب التطبيق" data-en="Tap “Get” next to the app">اضغط «احصل» بجانب التطبيق</b><br><span data-ar="من المكتبة أو من مصدر AltStore أضفته بنفسك، وانتظر اكتمال التثبيت." data-en="From the library or an AltStore source you added yourself, then wait for installation to finish.">من المكتبة أو من مصدر AltStore أضفته بنفسك، وانتظر اكتمال التثبيت.</span></div></div>
+<div class="step"><div><b data-ar="افتحه من المكتبة وجدّد قبل 7 أيام" data-en="Open it from the library, refresh before 7 days">افتحه من المكتبة وجدّد قبل 7 أيام</b><br><span data-ar="بحساب مجاني ينتهي التوقيع بعد 7 أيام؛ جدّده من Zeus قبل الانتهاء حتى يبقى التطبيق شغالاً." data-en="With a free account the signature expires after 7 days; refresh it in Zeus before then to keep the app working.">بحساب مجاني ينتهي التوقيع بعد 7 أيام؛ جدّده من Zeus قبل الانتهاء حتى يبقى التطبيق شغالاً.</span></div></div>
+</div>
+
+<div class="warn">
+<b data-ar="🔒 تنبيه أمان مهم" data-en="🔒 Important safety note">🔒 تنبيه أمان مهم</b>
+<ul>
+<li data-ar="حمّل Zeus فقط من الموقع الرسمي getzeus.app، ولا تثق بأي موقع أو قناة تدّعي توزيعه." data-en="Download Zeus only from the official site getzeus.app, and don't trust any site or channel claiming to distribute it.">حمّل Zeus فقط من الموقع الرسمي getzeus.app، ولا تثق بأي موقع أو قناة تدّعي توزيعه.</li>
+<li data-ar="لا تدخل حساب Apple إلا داخل الأدوات الرسمية، ولا تشاركه مع أي شخص أو موقع." data-en="Enter your Apple account only inside the official tools, and never share it with anyone or any site.">لا تدخل حساب Apple إلا داخل الأدوات الرسمية، ولا تشاركه مع أي شخص أو موقع.</li>
+<li data-ar="ثبّت فقط تطبيقات تملك حق استخدامها، ومن مصادر تثق بها." data-en="Install only apps you have the right to use, from sources you trust.">ثبّت فقط تطبيقات تملك حق استخدامها، ومن مصادر تثق بها.</li>
+</ul>
+</div>
+
+<h2><span data-ar="أسئلة شائعة" data-en="FAQ">أسئلة شائعة</span><span class="bar"></span></h2>
+<details><summary data-ar="هل Zeus مجاني فعلاً؟" data-en="Is Zeus really free?">هل Zeus مجاني فعلاً؟</summary><p data-ar="نعم، الأداة مجانية، وحساب Apple المجاني يكفي للبدء ضمن حدوده (7 أيام و3 تطبيقات)." data-en="Yes, the tool is free, and a free Apple account is enough to start within its limits (7 days, 3 apps).">نعم، الأداة مجانية، وحساب Apple المجاني يكفي للبدء ضمن حدوده (7 أيام و3 تطبيقات).</p></details>
+<details><summary data-ar="هل أحتاج جلبريك أو كمبيوتر؟" data-en="Do I need a jailbreak or a computer?">هل أحتاج جلبريك أو كمبيوتر؟</summary><p data-ar="لا جلبريك أبداً. الكمبيوتر يلزم مرة واحدة للإقران بطريقة Zeus Desktop (iOS 26 أو أقدم)، بينما a-Shell mini وiSH يعملان بدون كمبيوتر." data-en="No jailbreak ever. A computer is needed once for pairing with Zeus Desktop (iOS 26 or older), while a-Shell mini and iSH work without one.">لا جلبريك أبداً. الكمبيوتر يلزم مرة واحدة للإقران بطريقة Zeus Desktop (iOS 26 أو أقدم)، بينما a-Shell mini وiSH يعملان بدون كمبيوتر.</p></details>
+<details><summary data-ar="ليش التطبيق يوكف بعد أسبوع؟" data-en="Why does the app stop after a week?">ليش التطبيق يوكف بعد أسبوع؟</summary><p data-ar="هذا حد حساب Apple المجاني: التوقيع يدوم 7 أيام. جدّد التوقيع من Zeus قبل الانتهاء ويكمل التطبيق عمله." data-en="That is the free Apple account limit: signing lasts 7 days. Refresh the signature in Zeus before it expires and the app keeps working.">هذا حد حساب Apple المجاني: التوقيع يدوم 7 أيام. جدّد التوقيع من Zeus قبل الانتهاء ويكمل التطبيق عمله.</p></details>
+<details><summary data-ar="منو مطوّر Zeus؟" data-en="Who develops Zeus?">منو مطوّر Zeus؟</summary><p data-ar="فريق Zeus، وموقعهم الرسمي getzeus.app. هذه الصفحة تعريف وشرح من إعداد المبرمج مرتضى / Programmer Mortada فقط." data-en="The Zeus team, at getzeus.app. This page is only a guide prepared by المبرمج مرتضى / Programmer Mortada.">فريق Zeus، وموقعهم الرسمي getzeus.app. هذه الصفحة تعريف وشرح من إعداد المبرمج مرتضى / Programmer Mortada فقط.</p></details>
+
+<div class="cta">
+<a class="btn main" href="https://getzeus.app/ar/" target="_blank" rel="noopener" data-ar="⚡ الموقع الرسمي getzeus.app" data-en="⚡ Official site getzeus.app">⚡ الموقع الرسمي getzeus.app</a>
+</div>
+
+<footer>
+<p data-ar="أداة Zeus من تطوير فريقها — الموقع الرسمي:" data-en="Zeus is developed by its team — official site:">أداة Zeus من تطوير فريقها — الموقع الرسمي:</p> <a href="https://getzeus.app/ar/" target="_blank" rel="noopener">getzeus.app</a>
+<p><span data-ar="إعداد ونشر هذه الصفحة:" data-en="This page was prepared and published by:">إعداد ونشر هذه الصفحة:</span> <b>المبرمج مرتضى / Programmer Mortada</b> 🔴</p>
+</footer>
+</div>
+
+<button id="sab" aria-label="Sabouna AI"><span class="eye l"><span class="pupil"></span></span><span class="eye r"><span class="pupil"></span></span></button>
+<div id="panel">
+<div class="hd">🔴 صابونة AI — Sabouna AI</div>
+<div id="msgs"><div class="msg" id="hello">أهلاً! أنا صابونة AI. اسألني عن Zeus وطرق التثبيت وخطوات الاستخدام.</div></div>
+<div class="chips">
+<button class="chip" data-q="شنو Zeus؟">شنو Zeus؟</button>
+<button class="chip" data-q="شلون أثبّت بدون كمبيوتر؟">بدون كمبيوتر؟</button>
+<button class="chip" data-q="ليش يوكف التطبيق بعد 7 أيام؟">حد 7 أيام؟</button>
+</div>
+<form id="form"><input id="inp" placeholder="اسأل صابونة..." autocomplete="off"><button id="send" type="submit">➤</button></form>
+</div>
+
+<script>
+let lang='ar';
+const btn=document.getElementById('langBtn');
+btn.onclick=()=>{lang=lang==='ar'?'en':'ar';
+document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+document.querySelectorAll('[data-ar]').forEach(e=>e.innerHTML=e.dataset[lang]);
+btn.textContent=lang==='ar'?'English':'العربية';
+document.getElementById('hello').textContent=lang==='ar'?'أهلاً! أنا صابونة AI. اسألني عن Zeus وطرق التثبيت وخطوات الاستخدام.':'Hi! I am Sabouna AI. Ask me about Zeus, install methods and usage steps.';
+document.getElementById('inp').placeholder=lang==='ar'?'اسأل صابونة...':'Ask Sabouna...';};
+// pupils follow pointer
+const pupils=document.querySelectorAll('.pupil');
+addEventListener('pointermove',e=>{const r=document.getElementById('sab').getBoundingClientRect();
+const dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),m=Math.hypot(dx,dy)||1;
+pupils.forEach(p=>p.style.transform=`translate(${dx/m*3.5}px,${dy/m*3.5}px)`);});
+const panel=document.getElementById('panel');
+document.getElementById('sab').onclick=()=>panel.classList.toggle('open');
+const msgs=document.getElementById('msgs');
+function add(t,me){const d=document.createElement('div');d.className='msg'+(me?' me':'');d.textContent=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d;}
+const KB=[
+[/zeus|زيوس|شنو|what is/i,'Zeus أداة من تطوير فريق Zeus (getzeus.app) توقّع ملفات IPA وتثبّتها على iPhone/iPad بحساب Apple الخاص بك، مجاناً وبدون جلبريك، وتتطلب iOS 17+. هذه الصفحة من إعداد المبرمج مرتضى / Programmer Mortada فقط.'],
+[/كمبيوتر|computer|a-shell|ish/i,'بدون كمبيوتر: a-Shell mini هي الأسهل (من iOS 27)، أو iSH من داخل الجهاز. Zeus Desktop يحتاج كمبيوتر مرة واحدة للإقران على iOS 26 أو أقدم. الأدلة الرسمية روابطها بجدول المقارنة بالصفحة.'],
+[/7|سبعة|أسبوع|week|يوكف|expire/i,'حساب Apple المجاني يوقّع 7 أيام وبحد أقصى 3 تطبيقات. جدّد التوقيع من Zeus قبل انتهاء الأسبوع حتى يبقى التطبيق شغالاً.'],
+[/wireguard|نفق|tunnel/i,'تحتاج تطبيق WireGuard المجاني لتشغيل نفق Zeus أثناء التثبيت والتجديد، مع نمط المطوّر مفعّلاً وحساب Apple.'],
+[/أمان|safe|حساب|password|كلمة/i,'حمّل فقط من getzeus.app الرسمي، ولا تدخل حساب Apple إلا بالأدوات الرسمية، وثبّت فقط تطبيقات تملك حق استخدامها ومن مصادر تثق بها.'],
+[/تنزيل|download|رابط|link/i,'التنزيل الرسمي فقط من https://getzeus.app/ar/ — اختر طريقتك من جدول المقارنة بالصفحة.']];
+async function ask(q){add(q,true);
+for(const[re,a]of KB)if(re.test(q)){add(a);return;}
+const wait=add(lang==='ar'?'...أفكر':'...thinking');
+try{const r=await fetch('https://sabouna-ai-production.up.railway.app/api/assistant/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q,project:'Zeus Sideloading Guide',lang})});
+const d=await r.json().catch(()=>({}));
+wait.textContent=r.ok&&d.reply?d.reply:(d.error||(lang==='ar'?'عذراً، مساعد صابونة غير متاح حالياً. جرّب الأسئلة المقترحة عن الصفحة.':'Sorry, the Sabouna assistant is currently unavailable. Try the suggested page questions.'));
+}catch(e){wait.textContent=lang==='ar'?'عذراً، مساعد صابونة غير متاح حالياً. جرّب الأسئلة المقترحة عن الصفحة.':'Sorry, the Sabouna assistant is currently unavailable. Try the suggested page questions.';}
+msgs.scrollTop=msgs.scrollHeight;}
+document.getElementById('form').onsubmit=e=>{e.preventDefault();const i=document.getElementById('inp');if(i.value.trim()){ask(i.value.trim());i.value='';}};
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>ask(c.dataset.q));
+</script>
+</body>
+</html>
