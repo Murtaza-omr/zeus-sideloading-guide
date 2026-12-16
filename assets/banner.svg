@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset=".55" stop-color="#1b2a6b"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+<radialGradient id="ball" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#ff8a8a"/><stop offset=".55" stop-color="#e11d2e"/><stop offset="1" stop-color="#8f0f1d"/></radialGradient></defs>
+<rect width="1200" height="360" fill="url(#g)"/>
+<circle cx="1050" cy="60" r="180" fill="#ffffff" opacity=".06"/><circle cx="120" cy="330" r="150" fill="#ffffff" opacity=".05"/>
+<path d="M640 40 L560 190 h70 L540 320 L760 150 h-80 L740 40 Z" fill="#facc15" opacity=".92"/>
+<text x="70" y="130" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="800" fill="#fff">دليل Zeus للتثبيت الجانبي</text>
+<text x="70" y="190" font-family="Segoe UI,Arial,sans-serif" font-size="34" fill="#c7d2fe">Zeus Sideloading Guide — iPhone &amp; iPad</text>
+<text x="70" y="255" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#e0e7ff">صفحة تعريف أصلية · أداة Zeus من تطوير فريقها — getzeus.app</text>
+<text x="70" y="305" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#fde68a">إعداد ونشر الصفحة: المبرمج مرتضى / Programmer Mortada</text>
+<g><circle cx="1085" cy="275" r="52" fill="url(#ball)"/><ellipse cx="1068" cy="268" rx="13" ry="17" fill="#fff"/><ellipse cx="1102" cy="268" rx="13" ry="17" fill="#fff"/><circle cx="1070" cy="272" r="6" fill="#111"/><circle cx="1104" cy="272" r="6" fill="#111"/></g>
+</svg>
