@@ -5,9 +5,9 @@
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-جرّبه%20الآن-facc15)](https://murtaza-omr.github.io/zeus-sideloading-guide/)
 [![Official Site](https://img.shields.io/badge/Official-getzeus.app-6d28d9)](https://getzeus.app/ar/)
 
-> **نسبة الفضل / Credit:** أداة **Zeus** من تطوير **فريق Zeus** وموقعها الرسمي **[getzeus.app](https://getzeus.app/ar/)**، وليست من تطوير معدّ هذه الصفحة. هذه صفحة تعريف وشرح أصلية من إعداد ونشر **المبرمج مرتضى / Programmer Mortada** فقط، وكل روابط التنزيل فيها رسمية.
+> **نسبة الفضل / Credit:** أداة **Zeus** من تطوير **فريق Zeus** وموقعها الرسمي **[getzeus.app](https://getzeus.app/ar/)**، وليست من تطوير معدّ هذه الصفحة. هذه صفحة تعريف وشرح أصلية من إعداد ونشر **المطور مرتضى / Developer Mortada** فقط، وكل روابط التنزيل فيها رسمية.
 >
-> **Zeus** is developed by the **Zeus team** at **[getzeus.app](https://getzeus.app/ar/)** — it is not the page author's tool. This is an original guide page prepared and published by **المبرمج مرتضى / Programmer Mortada**, with official download links only.
+> **Zeus** is developed by the **Zeus team** at **[getzeus.app](https://getzeus.app/ar/)** — it is not the page author's tool. This is an original guide page prepared and published by **المطور مرتضى / Developer Mortada**, with official download links only.
 
 ## شنو Zeus؟ | What is Zeus?
 
@@ -60,7 +60,7 @@ Zeus signs IPA files and installs them on iPhone and iPad with your own Apple ac
 
 صفحة عربية RTL/إنجليزية LTR بمبدّل لغة، مقارنة طرق التثبيت، خطوات استخدام، أسئلة شائعة، ومساعد **صابونة AI** 🔴 يجيب عن الصفحة. الشرح مكتوب بكلمات أصلية، وروابط التنزيل كلها رسمية.
 
-إعداد ونشر الصفحة: **المبرمج مرتضى / Programmer Mortada** — وأداة Zeus نفسها من تطوير فريقها في [getzeus.app](https://getzeus.app/ar/).
+إعداد ونشر الصفحة: **المطور مرتضى / Developer Mortada** — وأداة Zeus نفسها من تطوير فريقها في [getzeus.app](https://getzeus.app/ar/).
 
 ## كلمات بحث | Keywords
 
